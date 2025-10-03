@@ -1,0 +1,26 @@
+Part a: Sum of Integers Using Autoboxing and Unboxing
+-----------------------------------------------------
+
+CODE:
+     import java.util.Scanner;
+     class PartA {
+     public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int sum = 0;
+        while (sc.hasNext()) {
+            String s = sc.next();
+            if (s.equalsIgnoreCase("stop")) break;
+            try { sum += Integer.parseInt(s); } catch (NumberFormatException e) { /* ignore */ }
+        }
+        System.out.println("Sum = " + sum);
+        sc.close();
+    }
+}
+
+OUTPUT:
+Enter numbers (type stop to end):
+10
+20
+30
+stop
+Sum = 60
